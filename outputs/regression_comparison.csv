@@ -1,0 +1,4 @@
+model,CV_MAE,CV_RMSE,CV_R2,CV_pct_pred_within_0_5D,Test_MAE,Test_RMSE,Test_R2,Test_pct_pred_within_0_5D
+Ridge (baseline),0.3264,0.4182,0.323,78.125,0.3207,0.4164,0.2696,79.7
+Random Forest,0.3293,0.4198,0.318,77.75,0.3186,0.4124,0.2837,79.8
+XGBoost,0.3256,0.4172,0.3262,77.75,0.3157,0.4071,0.3019,79.8

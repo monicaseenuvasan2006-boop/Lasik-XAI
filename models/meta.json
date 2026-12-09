@@ -1,0 +1,111 @@
+{
+  "features": [
+    "age",
+    "sex",
+    "sphere",
+    "cylinder",
+    "cct",
+    "k_mean",
+    "pupil_size",
+    "optical_zone",
+    "flap_thickness",
+    "correction_fraction",
+    "dry_eye_history",
+    "topo_asymmetry",
+    "spherical_equiv",
+    "ablation_depth",
+    "rsb",
+    "pta"
+  ],
+  "outcome_model": "XGBoost",
+  "risk_model": "XGBoost",
+  "risk_threshold_high": 0.03455782309174538,
+  "risk_threshold_moderate": 0.01727891154587269,
+  "target_sensitivity": 0.9,
+  "residual_q05": -0.6887827537357807,
+  "residual_q95": 0.6808894620537757,
+  "prevalence": 0.1174,
+  "train_ranges": {
+    "age": [
+      18.0,
+      55.0
+    ],
+    "sex": [
+      0.0,
+      1.0
+    ],
+    "sphere": [
+      -10.0,
+      -0.0
+    ],
+    "cylinder": [
+      -3.0,
+      -0.0
+    ],
+    "cct": [
+      460.0,
+      640.0
+    ],
+    "k_mean": [
+      38.0,
+      49.6
+    ],
+    "pupil_size": [
+      3.5,
+      8.0
+    ],
+    "optical_zone": [
+      6.0,
+      7.0
+    ],
+    "flap_thickness": [
+      90.0,
+      120.0
+    ],
+    "correction_fraction": [
+      0.8,
+      1.0
+    ],
+    "dry_eye_history": [
+      0.0,
+      1.0
+    ],
+    "topo_asymmetry": [
+      0.0,
+      0.92
+    ],
+    "spherical_equiv": [
+      -10.125,
+      -0.875
+    ],
+    "ablation_depth": [
+      11.393229166666666,
+      165.375
+    ],
+    "rsb": [
+      207.40625,
+      508.0
+    ],
+    "pta": [
+      0.17273122515616127,
+      0.5770536320434488
+    ]
+  },
+  "test_metrics": {
+    "outcome": {
+      "MAE": 0.3173953439021902,
+      "RMSE": 0.40925800040983723,
+      "R2": 0.2945975428786609,
+      "pct_pred_within_0_5D": 79.5
+    },
+    "risk": {
+      "AUC": 0.9194471063100734,
+      "AUPRC": 0.7718068833014387,
+      "Brier": 0.049693938344717026,
+      "threshold": 0.03455782309174538,
+      "sensitivity": 0.9145299145299145,
+      "specificity": 0.6772366930917327,
+      "PPV": 0.2729591836734694
+    }
+  }
+}

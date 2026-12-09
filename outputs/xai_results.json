@@ -1,0 +1,101 @@
+{
+  "risk_top_features": [
+    [
+      "Residual stromal bed (\u00b5m)",
+      0.9494
+    ],
+    [
+      "Topographic asymmetry index",
+      0.8831
+    ],
+    [
+      "Age (years)",
+      0.5692
+    ],
+    [
+      "Percent tissue altered",
+      0.3649
+    ],
+    [
+      "Central corneal thickness (\u00b5m)",
+      0.2611
+    ],
+    [
+      "Ablation depth (\u00b5m)",
+      0.2111
+    ]
+  ],
+  "outcome_top_features": [
+    [
+      "Planned correction fraction",
+      0.1455
+    ],
+    [
+      "Spherical equivalent (D)",
+      0.0767
+    ],
+    [
+      "Age (years)",
+      0.0627
+    ],
+    [
+      "Sphere (D)",
+      0.0313
+    ],
+    [
+      "Ablation depth (\u00b5m)",
+      0.0194
+    ],
+    [
+      "Topographic asymmetry index",
+      0.0159
+    ]
+  ],
+  "clinical_direction_checks": {
+    "rsb": {
+      "spearman": -0.829,
+      "expected_sign": -1,
+      "passed": true
+    },
+    "pta": {
+      "spearman": 0.47,
+      "expected_sign": 1,
+      "passed": true
+    },
+    "age": {
+      "spearman": -0.569,
+      "expected_sign": -1,
+      "passed": true
+    },
+    "topo_asymmetry": {
+      "spearman": 0.947,
+      "expected_sign": 1,
+      "passed": true
+    },
+    "dry_eye_history": {
+      "mean_abs_shap": 0.0086,
+      "expected": "near zero",
+      "passed": true
+    },
+    "sex": {
+      "mean_abs_shap": 0.0073,
+      "expected": "near zero",
+      "passed": true
+    }
+  },
+  "stability_risk_xgb": {
+    "mean_pairwise_spearman": 0.9639215686274508,
+    "top3_overlap": 0.8814814814814814,
+    "bootstraps": 10
+  },
+  "stability_outcome_xgb": {
+    "mean_pairwise_spearman": 0.9001307189542485,
+    "top3_overlap": 0.9333333333333331,
+    "bootstraps": 10
+  },
+  "counterfactual_example": {
+    "tier": "High",
+    "risk": 0.9917,
+    "n_options": 5
+  }
+}
