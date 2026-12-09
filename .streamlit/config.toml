@@ -1,3 +1,4 @@
+
 [theme]
 primaryColor = "#0f766e"
 
@@ -5,4 +6,4 @@ primaryColor = "#0f766e"
 gatherUsageStats = false
 
 [server]
-headless = false
+headless = true
